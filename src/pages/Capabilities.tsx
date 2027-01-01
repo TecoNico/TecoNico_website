@@ -13,7 +13,7 @@ export default function Capabilities() {
     <>
       <PageHead title="Capabilities">We build AI systems that do a defined job, connect to the tools you already use and ask a person when they aren't sure.</PageHead>
       <Section title="Engineering"><Defs items={technical} /></Section>
-      <Section tone="grey" title="Advisory"><Defs items={advisory} /></Section>
+      <Section tone="vellum" title="Advisory"><Defs items={advisory} /></Section>
       <Section title="What we connect to" intro="Using something else? If it has an API, tell us and we'll check."><Defs items={systems} /></Section>
       <Cta />
     </>

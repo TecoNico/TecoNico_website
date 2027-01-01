@@ -25,7 +25,7 @@ export default function Home() {
         <Defs items={problems} />
       </Section>
 
-      <Section tone="grey" title="From audit to launch, and you own each step" intro={<>What you hold at the end of every stage. <Link to="/process">See the full process</Link></>}>
+      <Section tone="vellum" title="From audit to launch, and you own each step" intro={<>What you hold at the end of every stage. <Link to="/process">See the full process</Link></>}>
         <Timeline />
       </Section>
 
@@ -36,7 +36,7 @@ export default function Home() {
         </div>
       </Section>
 
-      <Section tone="grey" title="Three systems, drawn step by step" intro={<>Reference designs, not client results. <span className="human">Red marks the step where a person decides.</span></>}>
+      <Section tone="vellum" title="Three systems, drawn step by step" intro={<>Reference designs, not client results. <span className="human">Red marks the step where a person decides.</span></>}>
         <div className="build-list">
           {builds.map((b) => (
             <article key={b.id}>
@@ -51,7 +51,7 @@ export default function Home() {
         <Models />
       </Section>
 
-      <Section tone="grey" title="How we treat your data" intro={<Link to="/about">Read more about security</Link>}>
+      <Section tone="vellum" title="How we treat your data" intro={<Link to="/about">Read more about security</Link>}>
         <Defs items={security} />
       </Section>
 

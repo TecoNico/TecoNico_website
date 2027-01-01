@@ -6,7 +6,7 @@ export default function Builds() {
     <>
       <PageHead title="Example builds">Three reference designs that show how we would solve a common bottleneck. They are not client results. We set the targets with you during the diagnostic, from your own baseline.</PageHead>
       {builds.map((b, i) => (
-        <section key={b.id} id={b.id} className={i % 2 ? "section" : "section grey"}>
+        <section key={b.id} id={b.id} className={i % 2 ? "section" : "section vellum"}>
           <div className="wrap build">
             <div><h2>{b.title}</h2><p className="muted">{b.who}</p></div>
             <div>

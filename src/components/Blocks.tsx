@@ -6,7 +6,7 @@ export function PageHead({ title, children }: { title: string; children: ReactNo
   return <div className="wrap page-head"><h1>{title}</h1><p className="lead">{children}</p></div>;
 }
 
-export function Section({ title, intro, tone, id, children }: { title: string; intro?: ReactNode; tone?: "grey"; id?: string; children: ReactNode }) {
+export function Section({ title, intro, tone, id, children }: { title: string; intro?: ReactNode; tone?: "vellum"; id?: string; children: ReactNode }) {
   return (
     <section id={id} className={tone ? `section ${tone}` : "section"}>
       <div className="wrap">
@@ -57,8 +57,7 @@ export function Models() {
     <div className="models">
       {models.map((m) => (
         <article key={m.name}>
-          <h3>{m.name}</h3>
-          <p className="muted">{m.term}</p>
+          <header><h3>{m.name}</h3><p>{m.term}</p></header>
           <p className="model-line">{m.line}</p>
           <h4>What you get</h4>
           <ul>{m.includes.map((i) => <li key={i}>{i}</li>)}</ul>

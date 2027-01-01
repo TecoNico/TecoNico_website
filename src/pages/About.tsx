@@ -7,7 +7,7 @@ export default function About() {
     <>
       <PageHead title="Security and about">We work inside your systems, so you should know exactly how we handle your data, your access and your code.</PageHead>
       <Section title="Data and access"><Defs items={security} /></Section>
-      <Section tone="grey" title="Keeping it running"><Defs items={reliability} /></Section>
+      <Section tone="vellum" title="Keeping it running"><Defs items={reliability} /></Section>
       <Section title="About TecoNico">
         <div className="prose">
           <p>TecoNico is an engineering company in Jaipur, India. We work remotely with teams in India and abroad.</p>
