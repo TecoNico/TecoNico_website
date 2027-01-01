@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds the site, commits the result to the "live" branch and updates the server.
+# Builds the site, commits the result to the "live" branch and pushes that branch to the server.
 # Usage: DEPLOY_HOST=<ssh host> scripts/publish.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -15,4 +15,5 @@ cp -r dist "$tree/site"
 git -C "$tree" add -A
 git -C "$tree" diff --cached --quiet || git -C "$tree" commit -qm "Publish $commit"
 git -C "$tree" push -q origin live
-if [ -n "${DEPLOY_HOST:-}" ]; then ssh "$DEPLOY_HOST" 'git -C /var/www/teconico pull -q --ff-only && git -C /var/www/teconico log -1 --oneline'; fi
+# The server's copy is a git checkout that updates itself when it receives a push.
+if [ -n "${DEPLOY_HOST:-}" ]; then git push -q "ssh://$DEPLOY_HOST/var/www/teconico" live:live; fi
